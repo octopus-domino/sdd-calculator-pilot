@@ -54,3 +54,15 @@
 
 Связи: REQ\_QUALITY, REQ\_SERVER, REQ\_UI, REQ\_INPUT, REQ\_PRECISION, REQ\_RANGE, REQ\_ERRORS, AC\_QUALITY, AC\_SERVER, AC\_UI, TASK\_CALC\_QUALITY\_REVIEW, TASK\_CALC\_DEPLOYMENT, TASK\_CALC\_RUNBOOK, TASK\_CALC\_RELEASE\_REVIEW
 
+## Модель архитектуры Calculator, итерация 2
+
+Проект модели по истории Kaneo klz2cp0qs79g2jnzitn4gy4t и принятым редакциям architecture a344ae35-f7be-11f1-b2ca-540a40baa012, implementation-plan 4a87b7c5-f7ac-11f1-a225-540a40baa012 и requirements ddda8564-f5fe-11f1-b962-540a40baa012. Этап 1 включает сервер, REST API и проект UI. Допуск HTML, CSS и JavaScript в src/main/resources/static/ и проверок в Chromium закреплён решением 58e76abe-f600-11f1-b962-540a40baa012 и отражён в ADR\_CALC\_UI\_LAYOUT по замечанию 2abd13b9-f7bd-11f1-b2da-540a40baa012. Реализация UI в TASK\_CALC\_CODE и браузерные проверки в TASK\_CALC\_AUTOTESTS относятся к этапу 2. Для полной приёмки нужны AC\_UI в Chromium и сетевая сверка AC\_SERVER. operationId calculate фиксируется для последующего OpenAPI 3.0.3 и узла INTERFACE в задаче TASK\_CALC\_API с проектным режимом NEW. Числовые правила, приоритет ошибок, лимит тела, измеримые параметры UI и детали REST остаются предложениями для владельца.
+
+### ARCH_MODEL_CALC_V1 — Браузер, REST и вычислительный компонент
+
+architecture-model.json содержит три вида: conceptual — браузер владеет черновиком и состоянием экрана, сервер владеет результатом и причинами ошибок; system\_interfaces — прямой клиент и UI используют одну операцию POST /api/v1/calculations с operationId calculate, статика этапа 2 обслуживается с того же источника; application — HTTP-адаптер ограничивает и разбирает недоверенное тело, внутренний компонент проверяет поля и вычисляет. Минимальные примеры для последующих проверок: 8 / 2 даёт «4»; 8 / пусто даёт ошибку второго операнда; 8 / -0.00 даёт ошибку деления на ноль. 10 / 0.00000001 даёт 1000000000, а 10.00000001 / 0.00000001 даёт ошибку диапазона. Для JSON с 8 / 2 и пробелами вне значений при 4096 байтах ожидается «4», при 4097 — только ошибка размера. В Chromium поздний успех 8 / 2 оставляет на экране ошибку более поздней попытки 8 / 0. Проверяемость редакции, диагностика и восстановление описаны в ADR\_CALC\_VERIFICATION.
+
+Связи: ADR\_CALC\_SERVICE\_BOUNDARY, ADR\_CALC\_DECIMAL, ADR\_CALC\_VALIDATION, ADR\_CALC\_HTTP\_LIMIT, ADR\_CALC\_REST, ADR\_CALC\_UI\_LAYOUT, ADR\_CALC\_UI\_STATES, ADR\_CALC\_VERIFICATION, TASK\_CALC\_MODEL, TASK\_CALC\_API, AC\_SERVER, AC\_UI, AC\_QUALITY
+
+Файлы и точные редакции: [architecture-model.json](evidence/architecture-model.json).
+

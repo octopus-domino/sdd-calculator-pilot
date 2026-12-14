@@ -5,7 +5,7 @@
 ## 1. Работы по декомпозиции
 
 - [x] 1.1 TASK_CALC_ADR — Архитектурные решения (architecture)
-- [ ] 1.2 TASK_CALC_MODEL — Модель архитектуры (architecture-model)
+- [x] 1.2 TASK_CALC_MODEL — Модель архитектуры (architecture-model)
 - [ ] 1.3 TASK_CALC_API — Контракт REST API (api)
 - [ ] 1.4 TASK_CALC_TEST_PLAN — План испытаний (test-plan)
 - [ ] 1.5 TASK_CALC_CONTRACT_TESTS — Контрактные тесты (contract-tests)
