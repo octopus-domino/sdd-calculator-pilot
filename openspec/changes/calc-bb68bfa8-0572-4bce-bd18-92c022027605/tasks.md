@@ -4,7 +4,7 @@
 
 ## 1. Работы по декомпозиции
 
-- [ ] 1.1 TASK_CALC6_ARCH — Архитектурное решение и числовые правила (architecture)
+- [x] 1.1 TASK_CALC6_ARCH — Архитектурное решение и числовые правила (architecture)
 - [ ] 1.2 TASK_CALC6_MODEL — Модель браузера и общего серверного расчёта (architecture-model)
 - [ ] 1.3 TASK_CALC6_API — Контракт нового API калькулятора (api)
 - [ ] 1.4 TASK_CALC6_SCENARIOS — Сценарии приёмки API и браузера (test-plan)
