@@ -1,0 +1,4 @@
+schema: spec-driven
+context: |
+  Synthetic CALC pilot. Flowable and human approvals are authoritative.
+  OpenSpec change is a readback projection, not an independent approval engine.
