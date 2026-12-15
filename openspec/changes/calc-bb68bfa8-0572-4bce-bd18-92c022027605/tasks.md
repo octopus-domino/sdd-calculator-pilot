@@ -10,7 +10,7 @@
 - [x] 1.4 TASK_CALC6_SCENARIOS — Сценарии приёмки API и браузера (test-plan)
 - [ ] 1.5 TASK_CALC6_SERVER — Общий серверный расчёт и обработка ошибок (code)
 - [ ] 1.6 TASK_CALC6_WEB — Адаптивная форма и доступный повтор расчёта (code)
-- [ ] 1.7 TASK_CALC6_CONTRACT_CHECKS — Независимые проверки контракта API (contract-tests)
+- [x] 1.7 TASK_CALC6_CONTRACT_CHECKS — Независимые проверки контракта API (contract-tests)
 - [ ] 1.8 TASK_CALC6_ACCEPTANCE_AUTOMATION — Автоматизация сквозных сценариев и проверок комплекта (automated-tests)
 - [ ] 1.9 TASK_CALC6_RUN_GUIDE — Инструкция запуска и диагностики калькулятора (runbook)
 - [ ] 1.10 TASK_CALC6_QUALITY — Независимая оценка фактических проверок (quality-review)
