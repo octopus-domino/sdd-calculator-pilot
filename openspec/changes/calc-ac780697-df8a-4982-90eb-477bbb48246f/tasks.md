@@ -6,7 +6,7 @@
 
 - [x] 1.1 TASK_CALC_DESIGN — Определить общую серверную логику и границы клиентов (architecture)
 - [x] 1.2 TASK_CALC_MODEL — Связать клиентов и серверную операцию в модели архитектуры (architecture-model)
-- [ ] 1.3 TASK_CALC_API — Описать новый контракт расчёта в OpenAPI 3.0.3 (api)
+- [x] 1.3 TASK_CALC_API — Описать новый контракт расчёта в OpenAPI 3.0.3 (api)
 - [ ] 1.4 TASK_CALC_SCENARIOS — Подготовить сценарии приёмки расчётов и доступности формы (test-plan)
 - [ ] 1.5 TASK_CALC_ENGINE — Реализовать серверную десятичную арифметику и модульные тесты (code)
 - [ ] 1.6 TASK_CALC_SERVER — Подключить общий расчёт к REST API (code)
