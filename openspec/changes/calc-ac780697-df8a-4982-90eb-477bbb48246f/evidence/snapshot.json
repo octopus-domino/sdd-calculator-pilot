@@ -1,0 +1,44 @@
+{
+  "schemaVersion" : "1.0",
+  "runId" : "ac780697-df8a-4982-90eb-477bbb48246f",
+  "storyId" : "uerhykwjkogj4qn8cca8ohcb",
+  "state" : "ACCEPTED_DESIGN_SNAPSHOT",
+  "projectionVersion" : "1",
+  "artifacts" : {
+    "requirements" : {
+      "sha256" : "bfe769964095e8001d749b5851a4db278e3562488cecb769dab860ed9fa032f2",
+      "sourceTaskId" : "b2554456-f948-11f1-8458-540a40baa012",
+      "file" : "evidence/requirements.json"
+    },
+    "implementation-plan" : {
+      "sha256" : "4bbeade033a628fc7aff8ba7e1f5566b6215794ae0d09768fee67e46c7e30002",
+      "sourceTaskId" : "37bfd3a8-f959-11f1-9246-540a40baa012",
+      "file" : "evidence/implementation-plan.json"
+    },
+    "architecture" : {
+      "sha256" : "05ef200d2e280262b4a6f4fb721f29336e75156f5433571914d81071dd193701",
+      "sourceTaskId" : "047ba212-f95a-11f1-9246-540a40baa012",
+      "file" : "evidence/architecture.json"
+    },
+    "architecture-model" : {
+      "sha256" : "c67c796f8fcf33c99c7730dfdf09dee2d479aab35894ec90aa871f3dada0ebc9",
+      "sourceTaskId" : "88544436-f95b-11f1-9246-540a40baa012",
+      "file" : "evidence/architecture-model.json"
+    },
+    "api" : {
+      "sha256" : "4d48032a5aea0fd928b163ab6393fa9a8594e5c5ddf447bcd7565adca35e9c3a",
+      "sourceTaskId" : "271d0010-f95e-11f1-9246-540a40baa012",
+      "file" : "evidence/api.json"
+    },
+    "test-plan" : {
+      "sha256" : "6b073f7bd6bc5fb54c08ce38269b5010246be8bbf04210db7d1c04d24ea33608",
+      "sourceTaskId" : "11c3896e-f960-11f1-9246-540a40baa012",
+      "file" : "evidence/test-plan.json"
+    },
+    "contract-tests" : {
+      "sha256" : "3aa3caaa8f4d273fdaf3b43f8a179b041ecd013c6bd88dca5354ea84518071ad",
+      "sourceTaskId" : "c32a2984-f961-11f1-9246-540a40baa012",
+      "file" : "evidence/contract-tests.json"
+    }
+  }
+}
