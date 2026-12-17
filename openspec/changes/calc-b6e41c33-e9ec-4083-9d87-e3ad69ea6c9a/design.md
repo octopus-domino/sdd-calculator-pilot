@@ -36,3 +36,15 @@
 
 Файлы и точные редакции: [architecture-model.json](evidence/architecture-model.json).
 
+## CALC8. Расчёт двух чисел
+
+Проект по требованиям v5 и модели v3. Диапазон, точность, округление и запись дробей ждут решения владельца.
+
+### API_CALC8_CALCULATE — Арифметика двух чисел
+
+Операция · calculate Вход · Две исходные строки и операция в порядке ввода. Результат · Десятичная строка. 8 / 2 даёт 4. Ошибки · Пустота, неверное число, выход за пределы или деление на ноль дают причину, позицию и исправление без результата.
+
+Связи: ADR\_CALC8\_SERVICE, ADR\_CALC8\_DECIMAL, ADR\_CALC8\_FEEDBACK, MODEL\_CALC8\_CALCULATION, REQ\_CALC8\_MATH, REQ\_CALC8\_ERRORS, REQ\_CALC8\_LIMITS, REQ\_CALC8\_WEB
+
+Файлы и точные редакции: [api.json](evidence/api.json).
+

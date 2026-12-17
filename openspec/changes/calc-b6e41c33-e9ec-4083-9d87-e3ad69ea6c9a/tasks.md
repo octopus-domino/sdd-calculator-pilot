@@ -4,7 +4,7 @@
 
 ## 1. Работы по декомпозиции
 
-- [ ] 1.1 TASK_CALC8_API — Контракт расчёта (api)
+- [x] 1.1 TASK_CALC8_API — Контракт расчёта (api)
 - [ ] 1.2 TASK_CALC8_CASES — Сценарии приёмки (test-plan)
 - [ ] 1.3 TASK_CALC8_SERVER — Серверная арифметика и ошибки (code)
 - [ ] 1.4 TASK_CALC8_WEB — Адаптивная форма (code)
